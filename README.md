@@ -33,6 +33,10 @@ The pretrained model was tested on a sample image.
 
 The model successfully generated Top-5 predictions with their corresponding confidence scores.
 
+### Sample Input Image
+
+![Sample dog image](images/sample_dog.jpeg)
+
 ## Environment
 
 * Google Colab
