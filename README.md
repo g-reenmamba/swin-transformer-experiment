@@ -36,6 +36,7 @@ The model successfully generated Top-5 predictions with their corresponding conf
 ### Sample Input Image
 
 ![Sample dog image](dog.jpeg)
+photo - Unsplash by @jpninanjohn
 
 ## Environment
 
