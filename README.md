@@ -1,12 +1,12 @@
-Swin Transformer — Image Classification Experiment
+# Swin Transformer — Image Classification Experiment
 
-About
+## About
 
 This is my first hands-on experiment with the Swin Transformer architecture.
 
 I explored Microsoft’s official implementation and experimented with the pretrained Swin-Tiny model to understand how transformer-based image classification works.
 
-What I explored
+## What I explored
 
 * Setting up the official Swin Transformer repository.
 * Loading the Swin-Tiny architecture.
@@ -16,7 +16,7 @@ What I explored
 * Extracting Top-5 ImageNet predictions.
 * Measuring inference time using a GPU.
 
-Model Details
+## Model Details
 
 Parameter	Details
 Architecture	Swin Transformer
@@ -27,23 +27,23 @@ Number of Classes	1000
 Parameters	~28.29 Million
 Framework	PyTorch
 
-Experiments
+## Experiments
 
 The pretrained model was tested on a sample image.
 
 The model successfully generated Top-5 predictions with their corresponding confidence scores.
 
-Environment
+## Environment
 
 * Google Colab
 * NVIDIA Tesla T4 GPU
 * Python
 * PyTorch
 
-References
+## References
 
-* Official Microsoft Swin Transformer Repository
-* Swin Transformer Research Paper
+- [Official Microsoft Swin Transformer Repository](https://github.com/microsoft/Swin-Transformer)
+- [Swin Transformer Research Paper](https://arxiv.org/abs/2103.14030)
 
 ⸻
 
